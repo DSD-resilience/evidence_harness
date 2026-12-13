@@ -1,0 +1,325 @@
+{
+  "question": "How many hours did Harbor Point report?",
+  "mode": "extractive",
+  "disposition": "contested",
+  "retrieval": {
+    "vector": [
+      "4c082af35544637066701c8b",
+      "559a48083d0063120a5657f2",
+      "2b4ae4da758505e8f86e78f3",
+      "e97deb898a36a79c5b772376"
+    ],
+    "knowledge_graph": [
+      "4c082af35544637066701c8b",
+      "559a48083d0063120a5657f2"
+    ]
+  },
+  "retrieval_paths": {
+    "vector": [
+      {
+        "id": "4c082af35544637066701c8b",
+        "score": 0.7442820564609666,
+        "path": [
+          "4c082af35544637066701c8b"
+        ]
+      },
+      {
+        "id": "559a48083d0063120a5657f2",
+        "score": 0.7442820564609666,
+        "path": [
+          "559a48083d0063120a5657f2"
+        ]
+      },
+      {
+        "id": "2b4ae4da758505e8f86e78f3",
+        "score": 0.28342876806001854,
+        "path": [
+          "2b4ae4da758505e8f86e78f3"
+        ]
+      },
+      {
+        "id": "e97deb898a36a79c5b772376",
+        "score": 0.2470833799983636,
+        "path": [
+          "e97deb898a36a79c5b772376"
+        ]
+      }
+    ],
+    "knowledge_graph": [
+      {
+        "id": "4c082af35544637066701c8b",
+        "score": 3,
+        "path": [
+          {
+            "subject": "Harbor Point",
+            "predicate": "reported hours",
+            "object": "143 hours",
+            "evidence": "4c082af35544637066701c8b"
+          }
+        ]
+      },
+      {
+        "id": "559a48083d0063120a5657f2",
+        "score": 3,
+        "path": [
+          {
+            "subject": "Harbor Point",
+            "predicate": "reported hours",
+            "object": "148 hours",
+            "evidence": "559a48083d0063120a5657f2"
+          }
+        ]
+      }
+    ]
+  },
+  "negative_provenance": {
+    "vector": {
+      "query": "How many hours did Harbor Point report?",
+      "terms": [
+        "harbor",
+        "hours",
+        "many",
+        "point",
+        "report"
+      ],
+      "searched": 4,
+      "result_count": 4,
+      "no_hits": false,
+      "documents_without_hits": []
+    },
+    "knowledge_graph": {
+      "query": "How many hours did Harbor Point report?",
+      "terms": [
+        "harbor",
+        "hours",
+        "many",
+        "point",
+        "report"
+      ],
+      "searched": 2,
+      "result_count": 2,
+      "no_hits": false,
+      "documents_without_hits": []
+    }
+  },
+  "coverage": {
+    "expected_missing": [
+      "reconciliation.txt"
+    ],
+    "expected_without_hits": [],
+    "skipped": []
+  },
+  "potential_conflicts": [
+    {
+      "subject": "harbor point",
+      "predicate": "reported hours",
+      "status": "potential_conflict",
+      "evidence": [
+        "4c082af35544637066701c8b",
+        "559a48083d0063120a5657f2"
+      ]
+    }
+  ],
+  "testimony": {
+    "vector": [
+      {
+        "id": "vector.testimony:1",
+        "claim": "Harbor Point | reported hours | 143 hours",
+        "quote": "Harbor Point | reported hours | 143 hours",
+        "evidence": [
+          "4c082af35544637066701c8b"
+        ],
+        "status": "source_excerpt",
+        "provisional": false
+      },
+      {
+        "id": "vector.testimony:2",
+        "claim": "Harbor Point | reported hours | 148 hours",
+        "quote": "Harbor Point | reported hours | 148 hours",
+        "evidence": [
+          "559a48083d0063120a5657f2"
+        ],
+        "status": "source_excerpt",
+        "provisional": false
+      },
+      {
+        "id": "vector.testimony:3",
+        "claim": "Harbor Point Analytics invoice export.",
+        "quote": "Harbor Point Analytics invoice export.",
+        "evidence": [
+          "2b4ae4da758505e8f86e78f3"
+        ],
+        "status": "source_excerpt",
+        "provisional": false
+      },
+      {
+        "id": "vector.testimony:4",
+        "claim": "Harbor Point Analytics weekly timesheet reconciliation.",
+        "quote": "Harbor Point Analytics weekly timesheet reconciliation.",
+        "evidence": [
+          "e97deb898a36a79c5b772376"
+        ],
+        "status": "source_excerpt",
+        "provisional": false
+      }
+    ],
+    "knowledge_graph": [
+      {
+        "id": "knowledge_graph.testimony:1",
+        "claim": "Harbor Point | reported hours | 143 hours",
+        "quote": "Harbor Point | reported hours | 143 hours",
+        "evidence": [
+          "4c082af35544637066701c8b"
+        ],
+        "status": "source_excerpt",
+        "provisional": false
+      },
+      {
+        "id": "knowledge_graph.testimony:2",
+        "claim": "Harbor Point | reported hours | 148 hours",
+        "quote": "Harbor Point | reported hours | 148 hours",
+        "evidence": [
+          "559a48083d0063120a5657f2"
+        ],
+        "status": "source_excerpt",
+        "provisional": false
+      }
+    ]
+  },
+  "cross_examination": {
+    "vector": [
+      {
+        "target": "knowledge_graph.testimony:1",
+        "status": "potential_conflict",
+        "objection": "Do these values refer to the same scope and period?",
+        "evidence": [
+          "4c082af35544637066701c8b",
+          "559a48083d0063120a5657f2"
+        ]
+      },
+      {
+        "target": "knowledge_graph.testimony:2",
+        "status": "potential_conflict",
+        "objection": "Do these values refer to the same scope and period?",
+        "evidence": [
+          "559a48083d0063120a5657f2",
+          "4c082af35544637066701c8b"
+        ]
+      }
+    ],
+    "knowledge_graph": [
+      {
+        "target": "vector.testimony:1",
+        "status": "potential_conflict",
+        "objection": "Do these values refer to the same scope and period?",
+        "evidence": [
+          "4c082af35544637066701c8b",
+          "559a48083d0063120a5657f2"
+        ]
+      },
+      {
+        "target": "vector.testimony:2",
+        "status": "potential_conflict",
+        "objection": "Do these values refer to the same scope and period?",
+        "evidence": [
+          "559a48083d0063120a5657f2",
+          "4c082af35544637066701c8b"
+        ]
+      },
+      {
+        "target": "vector.testimony:3",
+        "status": "retrieval_gap",
+        "objection": "My retrieval did not surface this passage.",
+        "evidence": [
+          "2b4ae4da758505e8f86e78f3"
+        ]
+      },
+      {
+        "target": "vector.testimony:4",
+        "status": "retrieval_gap",
+        "objection": "My retrieval did not surface this passage.",
+        "evidence": [
+          "e97deb898a36a79c5b772376"
+        ]
+      }
+    ]
+  },
+  "replies": {},
+  "findings": [],
+  "samples": [],
+  "hypothesis_matrix": [],
+  "evidence": {
+    "2b4ae4da758505e8f86e78f3": {
+      "id": "2b4ae4da758505e8f86e78f3",
+      "document": "invoice.txt",
+      "sha256": "72b1cea109639cf1c5f104e3c960522b9e04c33916c5426727bc6cfbdd2f3975",
+      "page": 1,
+      "bbox": null,
+      "method": "native",
+      "excerpt": "Harbor Point Analytics invoice export.",
+      "region": "fac0447c9fe61a2af99f54b8"
+    },
+    "4c082af35544637066701c8b": {
+      "id": "4c082af35544637066701c8b",
+      "document": "invoice.txt",
+      "sha256": "72b1cea109639cf1c5f104e3c960522b9e04c33916c5426727bc6cfbdd2f3975",
+      "page": 1,
+      "bbox": null,
+      "method": "native",
+      "excerpt": "Harbor Point | reported hours | 143 hours",
+      "region": "fac0447c9fe61a2af99f54b8"
+    },
+    "559a48083d0063120a5657f2": {
+      "id": "559a48083d0063120a5657f2",
+      "document": "timesheet.txt",
+      "sha256": "abb15894d063ad04ad11b37f92b4811a14bd5d59b4bcac82a3711f2b8b616c05",
+      "page": 2,
+      "bbox": null,
+      "method": "native",
+      "excerpt": "Harbor Point | reported hours | 148 hours",
+      "region": "fe43278753fbb6688cc39ebe"
+    },
+    "e97deb898a36a79c5b772376": {
+      "id": "e97deb898a36a79c5b772376",
+      "document": "timesheet.txt",
+      "sha256": "abb15894d063ad04ad11b37f92b4811a14bd5d59b4bcac82a3711f2b8b616c05",
+      "page": 1,
+      "bbox": null,
+      "method": "native",
+      "excerpt": "Harbor Point Analytics weekly timesheet reconciliation.",
+      "region": "e16edcf1aa7e5097fbf8442b"
+    }
+  },
+  "sources": [
+    {
+      "document": "invoice.txt",
+      "sha256": "72b1cea109639cf1c5f104e3c960522b9e04c33916c5426727bc6cfbdd2f3975"
+    },
+    {
+      "document": "timesheet.txt",
+      "sha256": "abb15894d063ad04ad11b37f92b4811a14bd5d59b4bcac82a3711f2b8b616c05"
+    }
+  ],
+  "visual_inventory": [],
+  "ingestion_errors": [],
+  "registered_plan": {
+    "question": "How many hours did Harbor Point report?",
+    "hypotheses": [
+      "The records use different reporting scopes",
+      "The records disagree about the same reporting scope"
+    ],
+    "expected_documents": [
+      "timesheet.txt",
+      "invoice.txt",
+      "reconciliation.txt"
+    ],
+    "analyst_prior": "I expect recorded hours and invoiced hours to differ. The reconciliation is needed to determine why.",
+    "registered_at": "2026-12-11T12:04:06.935128+00:00",
+    "sha256": "61f0ece70ef1c0705c33ca7f9e14cc7f72773e4e2622c28dd96f3886254a7d0f"
+  },
+  "human_review_required": true,
+  "shared_evidence_ids": [
+    "4c082af35544637066701c8b",
+    "559a48083d0063120a5657f2"
+  ]
+}

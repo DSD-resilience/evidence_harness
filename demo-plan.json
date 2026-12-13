@@ -1,0 +1,9 @@
+{
+  "question": "How many hours did Harbor Point report?",
+  "hypotheses": [
+    "The records use different reporting scopes",
+    "The records disagree about the same reporting scope"
+  ],
+  "expected_documents": ["timesheet.txt", "invoice.txt", "reconciliation.txt"],
+  "analyst_prior": "I expect recorded hours and invoiced hours to differ. The reconciliation is needed to determine why."
+}
